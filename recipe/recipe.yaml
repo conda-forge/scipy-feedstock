@@ -20,7 +20,7 @@ source:
     - patches/0003-preserve-sici-signed-zero.patch
 
 build:
-  number: 4
+  number: 5
   skip:
     - match(python, "<3.12")
 
