@@ -57,8 +57,6 @@ outputs:
         - liblapack
         - python
         - cython
-        # for https://github.com/scipy/scipy/issues/25904
-        - meson <1.12
         - meson-python
         - ninja
         - python-build
@@ -93,8 +91,6 @@ outputs:
         - liblapack
         - python
         - cython
-        # for https://github.com/scipy/scipy/issues/25904
-        - meson <1.12
         - meson-python
         - ninja
         - python-build
@@ -227,8 +223,6 @@ outputs:
             - cython
             - numpy
             - pybind11
-            # for https://github.com/scipy/scipy/issues/25904
-            - meson <1.12
             - meson-python
             - cmake
             - ninja
@@ -251,8 +245,6 @@ outputs:
         - python
         - pip
         - cython
-        # for https://github.com/scipy/scipy/issues/25904
-        - meson <1.12
         - meson-python
         - ninja
         - pkgconf
