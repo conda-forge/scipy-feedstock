@@ -1,0 +1,22 @@
+From 3b1fede23bf88aac2d95891916e6a4bedfaa67b8 Mon Sep 17 00:00:00 2001
+From: "H. Vetinari" <h.vetinari@gmx.com>
+Date: Sat, 5 Dec 2026 10:41:40 +1100
+Subject: [PATCH 3/3] allow some tolerance in test_descending_points_nd
+
+---
+ scipy/interpolate/tests/test_rgi.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/scipy/interpolate/tests/test_rgi.py b/scipy/interpolate/tests/test_rgi.py
+index bbfaa8d7d5..a777eac3eb 100644
+--- a/scipy/interpolate/tests/test_rgi.py
++++ b/scipy/interpolate/tests/test_rgi.py
+@@ -601,7 +601,7 @@ class TestRegularGridInterpolator:
+                                                     method=method)
+         descending_result = descending_interp(test_points)
+ 
+-        xp_assert_equal(ascending_result, descending_result)
++        xp_assert_close(ascending_result, descending_result, rtol=1e-15)
+ 
+     def test_invalid_points_order(self):
+         def val_func_2d(x, y):

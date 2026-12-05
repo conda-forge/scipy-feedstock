@@ -1,7 +1,7 @@
 From 10e7f5080d197c11fe51dbe76dc05e09b081316b Mon Sep 17 00:00:00 2001
 From: Ralf Gommers <ralf.gommers@gmail.com>
 Date: Wed, 15 Jul 2026 10:22:59 +0200
-Subject: [PATCH 2/2] TST: sparse.linalg: skip tfqmr/rand-sym-pd-F on all
+Subject: [PATCH 2/3] TST: sparse.linalg: skip tfqmr/rand-sym-pd-F on all
  platforms (#25632)
 
 ---
